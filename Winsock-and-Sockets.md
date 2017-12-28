@@ -3,6 +3,7 @@ In our code, the winsock is first added in “#include <WS2tcpip.h>” which is 
 The winsock is first called when writing:
 
 WSADATA wsData;
+
 WORD ver = MAKEWORD(2, 2);
 
 A **socket** is an end point that is match up with a port and an IP address, it is basically just a number but in the windows world it is made a type.
