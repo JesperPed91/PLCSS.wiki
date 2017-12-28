@@ -1,4 +1,4 @@
-## **Mini Project - PROGRAMMING OF COMPLEX SOFTWARE SYSTEMS**
+
  3. Semester - Medialogy 
 
 Group mta17334:
