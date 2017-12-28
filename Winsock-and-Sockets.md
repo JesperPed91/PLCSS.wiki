@@ -1,5 +1,5 @@
 **Winsock** is a file that makes is possible for Window programs to connect to the internet, it is short for ”Windows sockets”. 
-In our code, the winsock is first added in “#include <WS2tcpip.h>” which is a library that includes header files, functions and as mentioned the winsock. It is an API (Application Programming Interface) that is used to make programs function with internet. 
+In our code, the winsock is first added in “#include <WS2tcpip.h>” which is a header file that includes elements from the windows header file (_Windows.h_). It is an API (Application Programming Interface) that is used to make programs function with internet.
 The winsock is first called when writing:
 
 WSADATA wsData;
